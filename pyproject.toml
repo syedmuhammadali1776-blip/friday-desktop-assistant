@@ -1,0 +1,21 @@
+[project]
+name = "friday-assistant"
+version = "0.1.0"
+description = "Friday — a JARVIS-inspired, agentic Windows desktop AI assistant"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "Proprietary" }
+
+[tool.setuptools.packages.find]
+include = ["app*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+asyncio_mode = "auto"
+
+[tool.black]
+line-length = 100
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"

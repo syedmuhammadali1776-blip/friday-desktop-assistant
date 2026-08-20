@@ -1,0 +1,32 @@
+# Secret keys
+.env
+.env.*
+credentials.json
+token.json
+client_secret*.json
+
+# Private Google and browser data
+data/google/
+browser_profile/
+user_data/
+
+# Python environment and cache
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Generated data
+logs/
+screenshots/
+*.log
+
+# Editor and Windows files
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
+data/browser-profile/
+data/browser_profile/
+data/google/
